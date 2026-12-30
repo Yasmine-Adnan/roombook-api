@@ -11,3 +11,6 @@ sur le même créneau, ni au-delà de sa capacité.
 ## Lancer
 
     java -jar target/roombook-api-1.0.0-SNAPSHOT.jar
+## Intégration continue
+
+![CI RoomBook](https://github.com/Yasmine-Adnan/roombook-api/actions/workflows/ci.yml/badge.svg)

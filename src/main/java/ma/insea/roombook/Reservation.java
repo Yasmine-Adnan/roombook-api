@@ -11,8 +11,8 @@ public record Reservation(Salle salle, String demandeur, LocalDateTime debut, Lo
         }
     }
 
-    /** Deux créneaux se chevauchent s'ils ont une partie commune. */
+    /** Deux créneaux se chevauchent s'ils ont une partie commune ; deux créneaux qui se suivent sont acceptés. */
     public boolean chevauche(Reservation autre) {
-        return salle.equals(autre.salle) && !debut.isAfter(autre.fin) && autre.debut.isBefore(fin);
+        return salle.equals(autre.salle) && debut.isBefore(autre.fin) && autre.debut.isBefore(fin);
     }
 }
